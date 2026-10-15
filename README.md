@@ -15,7 +15,7 @@
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="i0verlord" height="30" width="40" />
   </a>
 
-  <a href="https://linkedin.com/in/aman-jain-a4592b223" target="blank">
+  <a href="https://www.linkedin.com/in/amanjain002" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aman-jain-a4592b223" height="30" width="40" />
   </a>
 </p>
