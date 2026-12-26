@@ -1,38 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" role="img" aria-label="Terminal introducing Aman Jain, software engineer and AI engineer" font-size="27" font-family="ui-monospace,Consolas,Menlo,monospace">
 <style>
-.a{animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:linear}
-/* s1-s7: line appears; t1-t4: typing cover slides off one character at a time */
-.s1{animation-name:s1}@keyframes s1{0%,1.43%{opacity:0}1.79%,95%{opacity:1}98.57%,100%{opacity:0}}
-.s2{animation-name:s2}@keyframes s2{0%,10.71%{opacity:0}11.07%,95%{opacity:1}98.57%,100%{opacity:0}}
-.s3{animation-name:s3}@keyframes s3{0%,15.71%{opacity:0}16.07%,95%{opacity:1}98.57%,100%{opacity:0}}
-.s4{animation-name:s4}@keyframes s4{0%,29.29%{opacity:0}29.64%,95%{opacity:1}98.57%,100%{opacity:0}}
-.s5{animation-name:s5}@keyframes s5{0%,32.86%{opacity:0}33.21%,95%{opacity:1}98.57%,100%{opacity:0}}
-.s6{animation-name:s6}@keyframes s6{0%,46.43%{opacity:0}46.79%,95%{opacity:1}98.57%,100%{opacity:0}}
-.s7{animation-name:s7}@keyframes s7{0%,50%{opacity:0}50.36%,95%{opacity:1}98.57%,100%{opacity:0}}
-.t1{animation-name:t1}@keyframes t1{0%,4.29%{transform:none;opacity:1;animation-timing-function:steps(6)}8.14%,10.29%{transform:translateX(90px);opacity:1}10.3%,100%{transform:translateX(90px);opacity:0}}
-.t2{animation-name:t2}@keyframes t2{0%,18.57%{transform:none;opacity:1;animation-timing-function:steps(13)}26.93%,29.07%{transform:translateX(195px);opacity:1}29.08%,100%{transform:translateX(195px);opacity:0}}
-.t3{animation-name:t3}@keyframes t3{0%,35.71%{transform:none;opacity:1;animation-timing-function:steps(13)}44.07%,46.21%{transform:translateX(195px);opacity:1}46.22%,100%{transform:translateX(195px);opacity:0}}
-.t4{animation-name:t4}@keyframes t4{0%,52.86%{transform:none;opacity:1;animation-timing-function:steps(6)}56.71%,58.86%{transform:translateX(90px);opacity:1}58.87%,100%{transform:translateX(90px);opacity:0}}
 .pulse{fill:none;stroke:#7dcfff;stroke-width:3;stroke-linecap:round;stroke-dasharray:8 92;animation:pulse 3.6s linear infinite}
 @keyframes pulse{to{stroke-dashoffset:-100}}
-.tank{animation-name:tank}@keyframes tank{0%,59%{transform:translateX(700px)}72%,75%{transform:none}75.6%{transform:translateX(12px)}78%,100%{transform:none}}
-.crate{animation-name:crate}@keyframes crate{0%,58.9%{opacity:0}59.5%,78%{opacity:1}78.1%,100%{opacity:0}}
-.shell{animation-name:shell}@keyframes shell{0%,75%{opacity:0;transform:none}75.1%{opacity:1;transform:none}78%{opacity:1;transform:translateX(-215px)}78.1%,100%{opacity:0;transform:translateX(-215px)}}
-.boom{transform-box:fill-box;transform-origin:center;animation-name:boom}@keyframes boom{0%,78%{opacity:0;transform:scale(.2)}78.5%{opacity:1;transform:scale(.6)}82%,100%{opacity:0;transform:scale(1.6)}}
-@media (prefers-reduced-motion:reduce){.a,.pulse{animation:none}.cover,.shell,.boom{opacity:0}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}
 </style>
-<clipPath id="card"><rect width="1200" height="580" rx="18"/></clipPath>
-<g clip-path="url(#card)">
-<rect width="1200" height="580" fill="#1a1b26"/><rect width="1200" height="56" fill="#24263a"/>
+<rect width="1200" height="580" rx="18" fill="#1a1b26"/>
+<path d="M0 18A18 18 0 0 1 18 0H1182A18 18 0 0 1 1200 18V56H0z" fill="#24263a"/>
 <circle cx="34" cy="28" r="8" fill="#f7768e"/><circle cx="60" cy="28" r="8" fill="#e0af68"/><circle cx="86" cy="28" r="8" fill="#9ece6a"/>
 <text x="600" y="36" text-anchor="middle" font-size="20" fill="#8c94bd">aman@amanjain.dev</text>
 
-<g class="a s1"><text x="48" y="112" fill="#9ece6a">$</text><text x="80" y="112" textLength="90" fill="#c0caf5">whoami</text><g class="a cover t1"><rect x="78" y="86" width="96" height="36" fill="#1a1b26"/><rect x="82" y="88" width="15" height="30" fill="#c0caf5"/></g></g>
-<g class="a s2"><text x="46" y="190" font-size="76" font-weight="700" fill="#7dcfff">Aman Jain</text><text x="48" y="236" fill="#bb9af7">software engineer &amp; ai engineer</text></g>
-<g class="a s3"><text x="48" y="302" fill="#9ece6a">$</text><text x="80" y="302" textLength="195" fill="#c0caf5">ls what-i-do/</text><g class="a cover t2"><rect x="78" y="276" width="201" height="36" fill="#1a1b26"/><rect x="82" y="278" width="15" height="30" fill="#c0caf5"/></g></g>
-<g class="a s4" fill="#7aa2f7"><text x="48" y="346">ai-engineering/</text><text x="400" y="346">full-stack-apps/</text><text x="770" y="346">game-dev/</text></g>
-<g class="a s5"><text x="48" y="412" fill="#9ece6a">$</text><text x="80" y="412" textLength="195" fill="#c0caf5">cat stack.txt</text><g class="a cover t3"><rect x="78" y="386" width="201" height="36" fill="#1a1b26"/><rect x="82" y="388" width="15" height="30" fill="#c0caf5"/></g></g>
-<g class="a s6"><text x="48" y="456" fill="#e0af68">python typescript fastapi react next.js docker godot</text></g>
+<g fill="#9ece6a"><text x="48" y="112">$</text><text x="48" y="302">$</text><text x="48" y="412">$</text><text x="48" y="526">$</text></g>
+<g fill="#c0caf5"><text x="80" y="112">whoami</text><text x="80" y="302">ls what-i-do/</text><text x="80" y="412">cat stack.txt</text><rect x="80" y="502" width="15" height="30"/></g>
+<text x="46" y="190" font-size="76" font-weight="700" fill="#7dcfff">Aman Jain</text>
+<text x="48" y="236" fill="#bb9af7">software engineer &amp; ai engineer</text>
+<g fill="#7aa2f7"><text x="48" y="346">ai-engineering/</text><text x="400" y="346">full-stack-apps/</text><text x="770" y="346">game-dev/</text></g>
+<text x="48" y="456" fill="#e0af68">python typescript fastapi react next.js docker godot</text>
 
 <path fill="none" stroke="#565f89" stroke-opacity=".6" stroke-width="1.5" d="M840 110L940 90M840 110L940 157M840 110L940 223M840 110L940 290M840 190L940 90M840 190L940 157M840 190L940 223M840 190L940 290M840 270L940 90M840 270L940 157M840 270L940 223M840 270L940 290M940 90L1040 125M940 90L1040 190M940 90L1040 255M940 157L1040 125M940 157L1040 190M940 157L1040 255M940 223L1040 125M940 223L1040 190M940 223L1040 255M940 290L1040 125M940 290L1040 190M940 290L1040 255M1040 125L1130 190M1040 190H1130M1040 255L1130 190"/>
 <path class="pulse" pathLength="100" d="M840 110L940 157L1040 125L1130 190"/>
@@ -42,14 +24,4 @@
 <path class="pulse" pathLength="100" style="animation-delay:-2.4s" d="M840 110L940 90L1040 125L1130 190"/>
 <path class="pulse" pathLength="100" style="animation-delay:-3s" d="M840 270L940 223L1040 255L1130 190"/>
 <g fill="#1a1b26" stroke="#bb9af7" stroke-width="2.5"><circle cx="840" cy="110" r="7"/><circle cx="840" cy="190" r="7"/><circle cx="840" cy="270" r="7"/><circle cx="940" cy="90" r="7"/><circle cx="940" cy="157" r="7"/><circle cx="940" cy="223" r="7"/><circle cx="940" cy="290" r="7"/><circle cx="1040" cy="125" r="7"/><circle cx="1040" cy="190" r="7"/><circle cx="1040" cy="255" r="7"/><circle cx="1130" cy="190" r="7"/></g>
-
-<g class="a s7">
-<text x="48" y="526" fill="#9ece6a">$</text><text x="80" y="526" textLength="90" fill="#c0caf5">./play</text><g class="a cover t4"><rect x="78" y="500" width="96" height="36" fill="#1a1b26"/><rect x="82" y="502" width="15" height="30" fill="#c0caf5"/></g>
-<path d="M300 558H1200" stroke="#565f89" stroke-width="3"/>
-<g class="a crate"><path fill="#e0af68" d="M440 516h40v40h-40z"/><path d="M440 516l40 40M480 516l-40 40" stroke="#1a1b26" stroke-width="4"/></g>
-<circle class="a boom" cx="460" cy="534" r="34" fill="#f7768e"/>
-<circle class="a shell" cx="690" cy="505" r="6" fill="#e0af68"/>
-<g class="a tank"><path fill="#9ece6a" d="M700 501h70v8h-70zM762 490h64v26h-64zM736 516h128v18h-128z"/><path fill="#565f89" d="M728 534h144v14l-10 9H738l-10-9z"/><g fill="#1a1b26"><circle cx="748" cy="545" r="6"/><circle cx="774" cy="545" r="6"/><circle cx="800" cy="545" r="6"/><circle cx="826" cy="545" r="6"/><circle cx="852" cy="545" r="6"/></g></g>
-</g>
-</g>
 </svg>
