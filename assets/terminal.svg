@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" role="img" aria-label="Terminal introducing Aman Jain, software engineer and AI engineer" font-size="27" font-family="ui-monospace,Consolas,Menlo,monospace">
+<style>
+.l{opacity:0;animation:in .4s forwards}
+.c{animation:blink 1.2s steps(1) infinite}
+@keyframes in{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}.c{animation:none}}
+</style>
+<rect width="1200" height="580" rx="18" fill="#1a1b26"/>
+<path d="M0 18A18 18 0 0 1 18 0H1182A18 18 0 0 1 1200 18V56H0z" fill="#24263a"/>
+<circle cx="34" cy="28" r="8" fill="#f7768e"/><circle cx="60" cy="28" r="8" fill="#e0af68"/><circle cx="86" cy="28" r="8" fill="#9ece6a"/>
+<text x="600" y="36" text-anchor="middle" font-size="20" fill="#8c94bd">aman@amanjain.dev</text>
+<g class="l" style="animation-delay:.2s"><text x="48" y="112" fill="#c0caf5"><tspan fill="#9ece6a">$</tspan> whoami</text></g>
+<g class="l" style="animation-delay:.9s"><text x="46" y="190" font-size="76" font-weight="700" fill="#7dcfff">Aman Jain</text><text x="48" y="236" fill="#bb9af7">software engineer &amp; ai engineer</text></g>
+<g class="l" style="animation-delay:1.8s"><text x="48" y="302" fill="#c0caf5"><tspan fill="#9ece6a">$</tspan> ls what-i-do/</text></g>
+<g class="l" style="animation-delay:2.4s" fill="#7aa2f7"><text x="48" y="346">ai-engineering/</text><text x="400" y="346">full-stack-apps/</text><text x="770" y="346">game-dev/</text></g>
+<g class="l" style="animation-delay:3.2s"><text x="48" y="412" fill="#c0caf5"><tspan fill="#9ece6a">$</tspan> cat stack.txt</text></g>
+<g class="l" style="animation-delay:3.8s"><text x="48" y="456" fill="#e0af68">python typescript fastapi react next.js docker godot</text></g>
+<g class="l" style="animation-delay:4.6s"><text x="48" y="526" fill="#9ece6a">$</text><rect class="c" x="80" y="502" width="16" height="30" fill="#c0caf5"/></g>
+</svg>
